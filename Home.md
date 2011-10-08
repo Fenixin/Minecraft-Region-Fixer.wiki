@@ -6,3 +6,4 @@
 ## Other stuff:
 
 * [[FAQ]]
+* [[Typical symptoms and possible solutions]]
