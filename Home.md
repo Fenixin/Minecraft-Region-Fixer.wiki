@@ -1,4 +1,6 @@
 ## News:
+* 2012-03-11: **Version 0.0.8:** This release fixes a critical bug, it was impossible to re write a chunk (so it was impossible to delete entities). softbagel spoted this problem first, thanks!
+
 * 2012-03-05: **Version 0.0.7:** Anvil support! Now Region Fixer only reads anvil worlds. The update was really easy thanks to nbt by twoolie and the help of dtrauma and macfreek who updated the library. I only had to change what files to search in region fixer. Thanks! Also, changing this make me realise that the aether was never scanned. Now it's fixed! The windows exe is in the downloads. Also, there's a new option "--interactive" that runs region-fixer in a console mode, at the moment is not very useful, but inteds to be something someday.
 
 * 2011-12-09: **Version 0.0.6:** Happy new year! I've just had the time to fix the windows multiprocessing thing and now there's a new windows exe in the download page. The problem was much easir than expected, I needed to activate freeze support for the application calling `freezing_support()` at the very start. There are a lot of changes since the last windows exe (v0.0.4), and some bugs fixed since v0.0.5, look at the commits if you want more details :P . Good luck!
