@@ -1,4 +1,6 @@
 ## News:
+* 2012-03-26: **Version 0.0.9:** Thanks to carlallen this new version should work in Mac OS X.
+
 * 2012-03-11: **Version 0.0.8:** This release fixes a critical bug, it was impossible to re write a chunk (so it was impossible to delete entities). softbagel spoted this problem first, thanks!
 
 * 2012-03-05: **Version 0.0.7:** Anvil support! Now Region Fixer only reads anvil worlds. The update was really easy thanks to nbt by twoolie and the help of dtrauma and macfreek who updated the library. I only had to change what files to search in region fixer. Thanks! Also, changing this make me realise that the aether was never scanned. Now it's fixed! The windows exe is in the downloads. Also, there's a new option "--interactive" that runs region-fixer in a console mode, at the moment is not very useful, but inteds to be something someday.
