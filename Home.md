@@ -4,6 +4,8 @@
 * [[Typical symptoms and possible solutions]]
 
 ## News:
+* 2012-10-18: A new version is still being developed very (very) slowly, is taking much more time than I expected but I think it's almost done. I've been between very busy and slacking off. No more to say!
+
 * 2012-03-26: **Version 0.0.9:** Thanks to carlallen this new version should work in Mac OS X.
 
 * 2012-03-11: **Version 0.0.8:** This release fixes a critical bug, it was impossible to re write a chunk (so it was impossible to delete entities). softbagel spoted this problem first, thanks!
