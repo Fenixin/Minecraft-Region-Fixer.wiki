@@ -24,4 +24,4 @@ Region files are like small file systems. A region file has a header (like the i
 ### Too-small region file
 It's a region file that it's so small in size that it doesn't have space to store the header. Any region file smaller than 8KiB is considered 'too-small'.
 
-**Solution:** Removing or replacing it with a backup are the only real solutions. The region file has almost no info in it, I would say it's not even ar egion file!
+**Solution:** Removing or replacing it with a backup are the only real solutions. The region file has almost no info in it, I would say it's not even a region file!
