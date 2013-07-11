@@ -2,6 +2,7 @@
 
 * [[FAQ]]
 * [[Typical symptoms and possible solutions]]
+* [[Chunk and region problems]]
 
 ## News:
 * 2013-07-11: **Version 0.1.1:** Another big update! This version adds code to detect chunks sharing offset and region files without header, improves the printing of results, fixes a bunch of bugs (some of them really nasty bugs) and a few things more.
