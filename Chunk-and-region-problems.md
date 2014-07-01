@@ -25,3 +25,8 @@ Region files are like small file systems. A region file has a header (like the i
 It's a region file that it's so small in size that it doesn't have space to store the header. Any region file smaller than 8KiB is considered 'too-small'.
 
 **Solution:** Removing or replacing it with a backup are the only real solutions. The region file has almost no info in it, I would say it's not even a region file!
+
+### Unreadable
+This mean that region-fixer couldn't acces to this region file. Althoug infrecuent there are a lot of causes for this: file permission, bad file system, IOErrors in the disk, etc...
+
+**Solution:** There's no solution from Region-Fixer point of view. It can't acces the file! Look by yourself what is going wrong.
