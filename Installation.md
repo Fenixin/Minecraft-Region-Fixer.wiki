@@ -41,7 +41,7 @@ this command will scan the whole world and report any problems found.
 
 Region-Fixer has a lot of useful options run "region-fixer.exe --help" to see them all.
 
-For more information on how to use it see [[Usage]].
+For examples on how to use it see [[Usage]].
 
 # Linux
 For linux the best way is to get the source from github using your preferred method, for example:
@@ -49,7 +49,11 @@ For linux the best way is to get the source from github using your preferred met
 
 To run it you only need the python interpreter which is most probably installed already in your distribution. If you want to run the GUI you have to install wxpython. In ubuntu 14.04 you can install it by install the package `python-wxgtk2.8` (I think... Please, if I'm wrong tell me the correct one!).
 
+For examples on how to use it see [[Usage]].
+
 # Mac
 First I have to say I don't own a Mac and I can't really write a tutorial for this. Said that, you need the same as in Linux: python and wxpython (for the GUI). Once installed it must work exactly the same way as in linux.
 
 If you have a better tutorial for mac I will be more than happy to post it here.
+
+For examples on how to use it see [[Usage]].
