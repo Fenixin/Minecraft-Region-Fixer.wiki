@@ -25,9 +25,13 @@ It's as easy as double clicking `regionfixer_gui.py`
 ### Using the command line interface
 
 Now run a CMD window. If you have windows 7/8 is as easy as write cmd in the start menu search and run it. At this point you have to change directory you are on to the one that stores region-fixer. To do this use the "cd" command. For example:
+```
 c:\Users\Fenixin\> cd Desktop
 c:\Users\Fenixin\Desktop\
-If you don't know how, google it! There are a lot of good tutorials, youtube is also a good place to search. Or look the [[Troubleshooting]], where there is a small tutorial.
+c:\Users\Fenixin\Desktop\cd ..
+c:\Users\Fenixin\
+```
+If you don't know how, google it! There are a lot of good tutorials, youtube is also a good place to search. 
 
 Finally you can run region-fixer, for that you will have to run something simillar to this:
 
