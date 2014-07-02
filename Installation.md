@@ -3,7 +3,7 @@ The best way is to run the executable file provided.
 
 If you want to run from source you need to install:
 
-1. **The python interpreter.** Two run Region Fixer you need to install python version 2.7.x (x meaning whatever number). Get 32 or 64bits depending on your platform, 64bits preferred. Remember your choice! You will have to download the next package with for ** the same platform and python version.** Download it from:
+1. **The python interpreter.** Two run Region Fixer you need to install python version 2.7.x (x meaning whatever number). Get 32 or 64bits depending on your platform, 64bits preferred. Remember your choice! You will have to download the next package with for **the same platform and python version.** Download it from:
     https://www.python.org/downloads/
 
 2. **WX widgets for python or wxPython.** This is only needed if you plan to run the GUI. As said before, choose the proper download for your windows and python installation! Download it from:
