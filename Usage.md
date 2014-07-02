@@ -2,7 +2,7 @@
 
 All usage examples shown here are for windows. The usage doesn't really change from Windows to Linux or Mac, so there are not linux or mac examples. The only change from platform to platform is how the program is executed, for instance:
 
-* **Windows:** from source code use `regionfixer.py` with the exe `regionfixer.exe`
+* **Windows:** from source code use `regionfixer.py` and with the exe `regionfixer.exe`
 * **Linux:** only the source code is available, you usually will need to run it as `python regionfixer.py`
 * **Mac:** I don't own a mac but as far as I know is exactly the same as in linux, you will need to run it as `python regionfixer.py`
 
@@ -341,9 +341,9 @@ In the example we scan the world using 4 processes and we delete all the entitie
 
 Region-Fixer will delete entities while scanning (that's why it says there are no chunks to delete at the end, it has deleted the entities in the middle of the scan), so it doesn't have to load those chunks twice.
 
-Please note, if you have a world with ** a lot ** of entities, you need to load that chunk in RAM in order to delete them. Sometimes you will need GBs of RAM and a good amount of time to do so, so please, be patient. 
+Please note, if you have a chunk with **a lot** of entities, you need to load that chunk in RAM in order to delete them. Sometimes you will need GBs of RAM and a good amount of time to do so, please, be patient. 
 
-Also, ** this method will delete all the entities ** in those chunks, at the moment of writing this Entities stored in chunks are:
+Also, **this method will delete all the entities** in those chunks, at the moment of writing this Entities stored in chunks are:
 
 - mobs
 - projectiles (arrows, snowballs...)
