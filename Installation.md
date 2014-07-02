@@ -41,6 +41,7 @@ this command will scan the whole world and report any problems found.
 
 Region-Fixer has a lot of useful options run "region-fixer.exe --help" to see them all.
 
+For more information on how to use it see [[Usage]].
 
 # Linux
 For linux the best way is to get the source from github using your preferred method, for example:
