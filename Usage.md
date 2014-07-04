@@ -27,7 +27,7 @@ Once in the prompt navigate to the folder where you have decompressed region fix
 In there you can read the program help using `region-fixer.py --help`, that will print a ton of options and stuff. Some commonly used options are:
 
 * `--processes` or `-p` that will set the number of processes to use, this will speed up the scan a lot (if you have a few cores to spare).
-* `--log myfilename.txt` or `-l myfilename.txt` that will save a log file with all in detail.
+* `--log myfilename.txt` or `-l myfilename.txt` that will save a log file with in detail results.
 
 Now lets see some usage examples in different cases:
 
@@ -72,7 +72,7 @@ You can also:
     Region files problems:
     No problems found.
 ```
-### Scannin a Minecraf world or a set of Minecraft worlds.
+### Scanning a Minecraf world or a set of Minecraft worlds.
 The typical usage of Region-Fixer will be to scan a whole world. To do that only point it to the world path. For exampe:
 ```
     $ regionfixer.py -p 4  c:\worlds\broken-world
@@ -272,9 +272,9 @@ If you have backups of you minecraft world you can use them to replace all the b
 There are options to replace all the chunks problems and all the region problems.
 
 ###Handling too many entities problems.
-Sometimes, while playing Minecraft, you ask to yourself "What would happend if I fill a whole chunk with tnt and I light it?". Well It's pretty awesome but after that your world probably won't work anymore because thousands of entities are moving in every direction and the server is dying trying to move all of them.
+Sometimes, while playing Minecraft, you ask to yourself "What would happend if I fill a whole chunk with TNT and I light it?". Well It's pretty awesome but after that your world probably won't work anymore because thousands of entities are moving in every direction and the server is dying trying to move all of them.
 
-When this happens you can use the options `--entity-limit` and `--delete-entities` to remove ** all ** the entities in any chunk that has more entities than the number given to `--entity-limit` as argument (150 entities by default).
+When this happens you can use the options `--entity-limit` and `--delete-entities` to remove **all** the entities in any chunk that has more entities than the number given to `--entity-limit` (150 entities by default).
 
 In the example we scan the world using 4 processes and we delete all the entities in any chunk that has more than 100 entities:
 
