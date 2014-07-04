@@ -1,3 +1,5 @@
+* **When using backups to replace chunks/regions in region fixer, what is a backup directory?** It's just another world directory. A copy of your world from the past.
+
 * **What does Minecraft Region-Fixer do?** It scans Minecraft worlds (Anvil format) searching for errors and reports them. It can also help to fix some of those errors.
 
 * **Does it fix worlds unredable by vanilla Minecraft because a mod inserted strange blocks, entities, etc?** No. In general Region-Fixer is mostly dedicated to check the integrity of region files, making it independent of of the Minecraft version. So, in general it **will** work with moded worlds (unless the mod changes the world format or the region format), but it **won't** remove strange moded things from the world.
