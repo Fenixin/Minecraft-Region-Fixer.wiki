@@ -14,20 +14,20 @@ Once you have followed the installation instructions you are ready to execute re
 
 To use the gui you only have to double click the file `regionfixer_gui.py` in a file explorer and that will pop-up the region-fixer gui.
 
-The GUI is pretty straightforward to use. You open a world (button in the top right) and then scan it (top right too), the results will be in the big text screen. Once you have the results you can choose between a few buttons (in the bottom riht) to do actions like delete all the broken chunks or delete the broken region files.
+The GUI is pretty straightforward to use. Open a world (button in the top right) and then scan it (top right too), the results will be shown in the "Results" section. Once you have the results you can choose between a few buttons (in the bottom riht) to do actions like delete all the broken chunks or delete the broken region files.
 
-You can also use brackups to replace broken chunks and region files. For that go to View menu and click in Backups. You can add as many world as you like and region fixer will try to find a sane chunk/region file to use in top-down order. Please, refer to the FAQ for info about what is a backup.
+You can also use backups to replace broken chunks and region files. For that go to View menu and click in Backups. You can add as many world as you like and region fixer will try to find a sane chunk/region file to use in top-down order. Please, refer to the [[FAQ]] for info about what is a backup.
 
 ## Command line interface
 
-First open a prompt (a MS-DOS window). The easiest why is probably to run `cmd.exe` in the run menu. If you are running windows 8 you only have to press the windows key and then write `cmd` and press enter.
+First, open a prompt (a MS-DOS window). The easiest why is probably to run `cmd.exe` in the run menu. If you are running windows 8 you only have to press the windows key and then write `cmd` and press enter.
 
-Once in the prompt navigate to the folder where you have decompressed region fixer. If you don't know hot to navigate in there, please, refer to the FAQ.
+Once in the prompt navigate to the folder where you have decompressed region fixer. If you don't know hot to navigate in there, please, refer to [[Troubleshooting]].
 
 In there you can read the program help using `region-fixer.py --help`, that will print a ton of options and stuff. Some commonly used options are:
 
 * `--processes` or `-p` that will set the number of processes to use, this will speed up the scan a lot (if you have a few cores to spare).
-* `--log myfilename.txt` or `-l myfilename.txt` that will save a log file with all the results in detail.
+* `--log myfilename.txt` or `-l myfilename.txt` that will save a log file with all in detail.
 
 Now lets see some usage examples in different cases:
 
