@@ -5,6 +5,10 @@
 * [[Chunk and region problems]]
 
 ## News:
+* v0.1.3 Update for 1.7 worlds! Update the NBT library (thanks nbt people!). Now 1.7 worlds work properly.
+
+* v0.1.2 Bug fix update
+
 * 2013-07-11: **Version 0.1.1:** Another big update! This version adds code to detect chunks sharing offset and region files without header, improves the printing of results, fixes a bunch of bugs (some of them really nasty bugs) and a few things more.
 
 * 2013-01-18: **Version 0.1.0:** Big update! This adds interactive mode, fixes a bunch of things and updates the nbt library.
