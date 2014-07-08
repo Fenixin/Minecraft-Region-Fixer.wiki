@@ -33,6 +33,9 @@ Now lets see some usage examples in different cases:
 
 ### Scanning single region files or arbitrary region sets.
 If you know where the problem is you can scan a single region file instead of scanning the whole world and save precious time. You can also scan a few region files from different locations. Example:
+
+**NOTE: The first line is the command used to run region fixer. The first character in this line is the prompt symbol and is not part of the command.**
+
 ```
     > regionfixer.py c:\worlds\test\region\r.1.1.mca
 
