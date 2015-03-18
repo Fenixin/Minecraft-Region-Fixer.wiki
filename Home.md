@@ -5,6 +5,8 @@
 * [[Chunk and region problems]]
 
 ## News:
+* 2015-03-18: Region-Fixer v0.2.0 is here! And now it has a GUI! Lots of changes and improvements, and probably some bugs.
+
 * v0.1.3 Update for 1.7 worlds! Update the NBT library (thanks nbt people!). Now 1.7 worlds work properly.
 
 * v0.1.2 Bug fix update
