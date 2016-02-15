@@ -39,7 +39,7 @@ Finally you can run region-fixer, for that you will have to run something simill
 
 this command will scan the whole world and report any problems found.
 
-Region-Fixer has a lot of useful options run "region-fixer.exe --help" to see them all.
+Region-Fixer has a lot of useful options run "regionfixer.exe --help" to see them all.
 
 For examples on how to use it see [[Usage]].
 
