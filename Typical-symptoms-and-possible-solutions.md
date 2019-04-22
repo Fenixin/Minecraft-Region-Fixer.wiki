@@ -1,3 +1,5 @@
+## NOTE: this page might be outdated
+
 ### The world loads in the server but after that nothing happens and the cpu usage is 100%.
 
 This is probably a too much entities problem. These problem have two forms:
