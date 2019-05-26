@@ -4,13 +4,14 @@
 
 If you want to run from source you need to install:
 
-1. **The python interpreter.** To run Region Fixer you need to install python version 2.7.x (x meaning whatever number but the bigger the better). Get 32 or 64bits depending on your platform, 64bits preferred. Remember your choice! You will have to download the next package (needed to run the GUI) with for **the same platform and python version.** Download it from:
+1. **The python interpreter.** To run Region Fixer you need to install python version 3.x (x meaning whatever number but the bigger the better). Get 32 or 64bits depending on your platform, 64bits preferred. Remember your choice! You will have to download the next package (needed to run the GUI) with for **the same platform and python version.** Download it from:
     https://www.python.org/downloads/
 
-2. **WX widgets for python or wxPython.** This is only needed if you plan to run the GUI. As said before, choose the proper download for your windows and python installation! Download it from:
-http://wxpython.org/download.php#msw
+~~2. **WX widgets for python or wxPython.** This is only needed if you plan to run the GUI. As said before, choose the proper download for your windows and python installation! Download it from:
+http://wxpython.org/download.php#msw~~
+I'm afraid there is no GUI right now. Hopefully I'll fix it soon (tm).
 
-For example if I have a windows 8 64bits I would have to download python 2.7.7 for windows 64bits and wxpython for python 2.7.7 64bits.
+For example if I have a windows 10 64bits I would have to download python 3.4 for windows 64bits and wxpython for python 3.4 64bits.
 
 ## Getting started
 First you have to download the source code. Te source is in github, you can find a download button at the bottom of the right column. Also here it is a direct link:
@@ -20,7 +21,8 @@ https://github.com/Fenixin/Minecraft-Region-Fixer/archive/master.zip
 Decompress it using your favourite software in any place, but please, rememeber where.
 
 ### Using the graphic interface
-It's as easy as double clicking `regionfixer_gui.py`
+~~It's as easy as double clicking `regionfixer_gui.py`~~
+Right now there is no GUI available, it will be back as soon as I can fix it.
 
 ### Using the command line interface
 
