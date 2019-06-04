@@ -21,7 +21,9 @@ Region files are like small file systems. A region file has a header (like the i
 **Solution:** One of the chunks, is not really there, it jus has a reference in the region header. The solution is to remove the false reference from the region header.
 
 ### Missing 'Entities' TAG
-In the last bug reports chunks with the mandatory TAG 'Entities' have been found. Region Fixer can now detect this chunks. Note that It doesn't check for other NBT structure right now.
+In the last bug reports chunks missing the mandatory TAG 'Entities' have been found. Region Fixer can now detect this chunks. Note that It doesn't check for any other mandatory tags in the NBT structure right now, though it seems that a lot of mandatory tags could be missing.
+
+If you want to know more please, see [issue #75](https://github.com/Fenixin/Minecraft-Region-Fixer/issues/75)
 
 **Solution:** Region fixer can remove this chunks or create the missing NBT structure.
 
