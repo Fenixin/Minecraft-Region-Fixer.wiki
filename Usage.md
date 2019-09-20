@@ -2,7 +2,7 @@
 
 All usage examples shown here are for windows. The usage doesn't really change from Windows to Linux or Mac, so there are not linux or mac examples. The only change from platform to platform is how the program is executed, for instance:
 
-* **Windows:** from source code use `regionfixer.py` and with the exe `regionfixer.exe`. Depending on your python enviroment you may need to use `python regionfixer.py` to run it.
+* **Windows:** from source code use `regionfixer.py`. Depending on your python enviroment you may need to use `python regionfixer.py` to run it.
 * **Linux:** only the source code is available, you usually will need to run it as `python regionfixer.py`
 * **Mac:** I don't own a mac but as far as I know is exactly the same as in linux, you will need to run it as `python regionfixer.py`
 
