@@ -5,7 +5,8 @@
 * [[Chunk and region problems]]
 
 ## News:
-* 2019-04-22: Version v0.3.0 is out. This fixes a lot of bugs and updates region fixer to the new world format. The GUI is not working right now and the windows exe is not yet created. IMPORTANT: this new version of region fixer only works with python 3.x. To get it just go the repository and download the master branch or the release.
+* 2019.09.20: v0.3.2, bugfix release. See the release [page](https://github.com/Fenixin/Minecraft-Region-Fixer/releases/tag/v0.3.2) to know more.
+* 2019.04.22: Version v0.3.0 is out. This fixes a lot of bugs and updates region fixer to the new world format. The GUI is not working right now and the windows exe is not yet created. IMPORTANT: this new version of region fixer only works with python 3.x. To get it just go the repository and download the master branch or the release.
 
 * 2015-03-18: Region-Fixer v0.2.0 is here! And now it has a GUI! Lots of changes and improvements, and probably some bugs.
 
