@@ -4,14 +4,14 @@
 
 If you want to run from source you need to install:
 
-1. **The python interpreter.** To run Region Fixer you need to install python version 3.x (x meaning whatever number but the bigger the better). Get 32 or 64bits depending on your platform, 64bits preferred. Remember your choice! You will have to download the next package (needed to run the GUI) with for **the same platform and python version.** Download it from:
+1. **The python interpreter.** To run Region Fixer you need to install python version 3.x (x meaning whatever number but the bigger the better). Get 32 or 64bits depending on your platform, 64bits preferred. ~~Remember your choice! You will have to download the next package (needed to run the GUI) with for **the same platform and python version**~~. Download it from:
     https://www.python.org/downloads/
 
 ~~2. **WX widgets for python or wxPython.** This is only needed if you plan to run the GUI. As said before, choose the proper download for your windows and python installation! Download it from:
 http://wxpython.org/download.php#msw~~
 I'm afraid there is no GUI right now. Hopefully I'll fix it soon (tm).
 
-For example if I have a windows 10 64bits I would have to download python 3.4 for windows 64bits and wxpython for python 3.4 64bits.
+~~For example if I have a windows 10 64bits I would have to download python 3.4 for windows 64bits and wxpython for python 3.4 64bits.~~
 
 ## Getting started
 First you have to download the source code. Te source is in github, you can find a download button at the bottom of the right column. Also here it is a direct link:
@@ -37,7 +37,7 @@ If you don't know how, google it! There are a lot of good tutorials, youtube is 
 
 Finally you can run region-fixer, for that you will have to run something simillar to this:
 
-`region-fixer.py c:\Users\Owner\Minecraft-worlds\broken-world\`
+`python regionfixer.py "c:\Users\Owner\Minecraft-worlds\broken-world\"`
 
 this command will scan the whole world and report any problems found.
 
