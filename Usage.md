@@ -12,11 +12,13 @@ All usage examples shown here are for windows. The usage doesn't really change f
 
 ## Command line interface
 
-First, open a prompt (a MS-DOS window). The easiest why is probably to run `cmd.exe` in the run menu. If you are running windows 8 you only have to press the windows key and then write `cmd` and press enter.
+First, open a prompt (a MS-DOS window). The easiest why is probably to run `cmd.exe` in the run menu (use "windows key + r" as shortcut). If you are running windows 8/10 you only have to press the windows key and then write `cmd` and press enter.
 
-Once in the prompt navigate to the folder where you have decompressed region fixer. If you don't know hot to navigate in there, please, refer to [[Troubleshooting]].
+Once in the prompt navigate to the folder where you have decompressed region fixer. If you don't know hot to navigate in there, please, try to watch a tutorial on how to change directories and execute programs from the command prompt. Youtube and Google are your friends!
 
-In there you can read the program help using `region-fixer.py --help`, that will print a ton of options and stuff. Some commonly used options are:
+If you are unable to run Region Fixer refer to [[Troubleshooting]].
+
+Once you got it running you can read the program help using `python region-fixer.py --help`. That will print a ton of options and stuff. Some commonly used options are:
 
 * `--processes` or `-p` that will set the number of processes to use, this will speed up the scan a lot (if you have a few cores to spare).
 * `--log myfilename.txt` or `-l myfilename.txt` that will save a log file with in detail results.
@@ -29,7 +31,7 @@ If you know where the problem is you can scan a single region file instead of sc
 **NOTE: The first line is the command used to run region fixer. The first character in this line is the prompt symbol and is not part of the command.**
 
 ```
-    > regionfixer.py c:\worlds\test\region\r.1.1.mca
+    > python regionfixer.py c:\worlds\test\region\r.1.1.mca
 
     Welcome to Region Fixer!
     (version: 0.2.0)
@@ -49,7 +51,7 @@ If you know where the problem is you can scan a single region file instead of sc
 ```
 You can also:
 ```
-    > regionfixer.py -p 4 c:\worlds\test2\region\*.mca
+    > python regionfixer.py -p 4 c:\worlds\test2\region\*.mca
 
     Welcome to Region Fixer!
     (version: 0.2.0)
@@ -127,9 +129,9 @@ The typical usage of Region-Fixer will be to scan a whole world. To do that only
 You can also point to a few worlds and Region-Fixer will scan them all.
 
 ### Deleting broken stuff.
-You can use the --delete-... options to delete broken chunks or broken region files or even entities when there are too many in a chunk. In the next example we see the results of using `--delete-corrupted` and we use four processes to scan the world (we add the option `-p 4`):
+You can use the `--delete-*` options to delete broken chunks or broken region files or even entities when there are too many in a chunk. In the next example we see the results of using `--delete-corrupted` and we use four processes to scan the world (we add the option `-p 4`):
 ```
-    $ regionfixer.py -p 4 --delete-corrupted c:\worlds\broken-world
+    $ python regionfixer.py -p 4 --delete-corrupted "c:\worlds\broken-world"
     Welcome to Region Fixer!
     (version: 0.2.0)
 
@@ -196,10 +198,10 @@ You can use the --delete-... options to delete broken chunks or broken region fi
 ```
 
 ### Replacing chunks or region files.
-If you have backups of you minecraft world you can use them to replace all the broken chunks and region files. For that use the options `--replace-...` in combination with the option `--backup`. The option `--backup` wants as argument paths to Minecraft worlds that are backups of your world. For example, this command will scan the world using 4 processes and then replace any wrong-located chunks found using the backups in one of the two backup directories provided (you can add as many backups directories as you want, writing them comma separated):
+If you have backups of you minecraft world you can use them to replace all the broken chunks and region files. For that use the options `--replace-*` in combination with the option `--backup`. The option `--backup` wants as argument paths to Minecraft worlds that are backups of your world. For example, this command will scan the world using 4 processes and then replace any wrong-located chunks found using the backups in one of the two backup directories provided (you can add as many backups directories as you want, writing them comma separated):
 
 ```
-    > regionfixer.py -p 4 --replace-wrong --backups 
+    > python regionfixer.py -p 4 --replace-wrong --backups 
     c:\mine-backups\2014-06,c:\mine-backups\2014-05 c:\worlds\broken-world
 
     Welcome to Region Fixer!
@@ -355,7 +357,7 @@ This mode allows you to keep the scan information while you decide what to do wi
 In this example we use interactive mode to remove chunks sharing offset. First we scan the world:
 
 ```
-    $ regionfixer.py -p 4 --interactive ~/cosas\ minecraft/Mundos\ corruptos\ \(anv
+    $ python regionfixer.py -p 4 --interactive ~/cosas\ minecraft/Mundos\ corruptos\ \(anv
     il\)/Otros/2014.06.17\ #\ Crafted\ with\ all\ the\ possible\ chunk\ problems/
 
     Welcome to Region Fixer!
