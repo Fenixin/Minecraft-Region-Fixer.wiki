@@ -10,18 +10,6 @@ All usage examples shown here are for windows. The usage doesn't really change f
 
 `python regionfixer.py "c:\Mincraft servers\1º server with strangely long name#3"`
 
-## Graphic user interface
-
-Region fixer comes in two variants: the command line application and the GUI (a typical windows application).
-
-Once you have followed the installation instructions you are ready to execute region fixer in command line or in GUI.
-
-To use the gui you only have to double click the file `regionfixer_gui.py` in a file explorer and that will pop-up the region-fixer gui.
-
-The GUI is pretty straightforward to use. Open a world (button in the top right) and then scan it (top right too), the results will be shown in the "Results" section. Once you have the results you can choose between a few buttons (in the bottom riht) to do actions like delete all the broken chunks or delete the broken region files.
-
-You can also use backups to replace broken chunks and region files. For that go to View menu and click in Backups. You can add as many world as you like and region fixer will try to find a sane chunk/region file to use in top-down order. Please, refer to the [[FAQ]] for info about what is a backup.
-
 ## Command line interface
 
 First, open a prompt (a MS-DOS window). The easiest why is probably to run `cmd.exe` in the run menu. If you are running windows 8 you only have to press the windows key and then write `cmd` and press enter.
