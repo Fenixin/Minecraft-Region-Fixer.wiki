@@ -1,5 +1,9 @@
-## Stuff:
+## Hello!
+If you are here you probably are searching information about how to run regionfixer. Consider reading the next pages to help your start with it, and bear in mind that some of them might be outdated:
 
+* [[Installation]]
+* [[Usage]]
+* [[Troubleshooting]]
 * [[FAQ]]
 * [[Typical symptoms and possible solutions]]
 * [[Chunk and region problems]]
