@@ -2,16 +2,10 @@
 
 ## Running using the source code
 
-If you want to run from source you need to install:
+If you want to run region fixer you need to install the python interpreter. You will need to install python version 3.x (x meaning whatever number but the bigger the better). Get 32 or 64bits depending on your platform, 64bits preferred. You can install it from the Microsoft Store within Windows 10. Just open the start menu in windows and write "Microsoft store", search for python and it will install and configure it for you.
 
-1. **The python interpreter.** To run Region Fixer you need to install python version 3.x (x meaning whatever number but the bigger the better). Get 32 or 64bits depending on your platform, 64bits preferred. ~~Remember your choice! You will have to download the next package (needed to run the GUI) with for **the same platform and python version**~~. Download it from:
+You can also download it from the official web and install it yourself. Be warned, if you don't add python binaries to the PATH you won't be able to run regionfixer, see [[Troubleshooting]]. You can download it from:
     https://www.python.org/downloads/
-
-~~2. **WX widgets for python or wxPython.** This is only needed if you plan to run the GUI. As said before, choose the proper download for your windows and python installation! Download it from:
-http://wxpython.org/download.php#msw~~
-I'm afraid there is no GUI right now. Hopefully I'll fix it soon (tm).
-
-~~For example if I have a windows 10 64bits I would have to download python 3.4 for windows 64bits and wxpython for python 3.4 64bits.~~
 
 ## Getting started
 First you have to download the source code. Te source is in github, you can find a download button at the bottom of the right column. Also here it is a direct link:
@@ -19,10 +13,6 @@ First you have to download the source code. Te source is in github, you can find
 https://github.com/Fenixin/Minecraft-Region-Fixer/archive/master.zip
 
 Decompress it using your favourite software in any place, but please, rememeber where.
-
-### Using the graphic interface
-~~It's as easy as double clicking `regionfixer_gui.py`~~
-Right now there is no GUI available, it will be back as soon as I can fix it.
 
 ### Using the command line interface
 
@@ -41,7 +31,7 @@ Finally you can run region-fixer, for that you will have to run something simill
 
 this command will scan the whole world and report any problems found.
 
-Region-Fixer has a lot of useful options run "regionfixer.exe --help" to see them all.
+Region-Fixer has a lot of useful options run "python regionfixer.py --help" to see them all.
 
 For examples on how to use it see [[Usage]].
 
@@ -49,7 +39,7 @@ For examples on how to use it see [[Usage]].
 For linux the best way is to get the source from github using your preferred method, for example:
 `git clone https://github.com/Fenixin/Minecraft-Region-Fixer.git`
 
-To run it you only need the python interpreter which is most probably installed already in your distribution. If you want to run the GUI you have to install wxpython. In ubuntu 14.04 you can install it by install the package `python-wxgtk2.8` (I think... Please, if I'm wrong tell me the correct one!).
+To run it you only need the python interpreter which is most probably installed already in your distribution.
 
 For examples on how to use it see [[Usage]].
 
