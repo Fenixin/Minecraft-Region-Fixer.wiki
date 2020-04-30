@@ -1,4 +1,4 @@
-* **Can I download a windows exe so I don't have to install python or other strange things?** No. The windows executable is no longer maintaind. If you download one of the .exe that can be found diving deep enough in the releases page you will find yourself with a very old version of region fixer that won't work. So don't do it.
+* **Can I download a windows exe so I don't have to install python or other strange things?** No. The windows executable is no longer maintaind. If you downloaded one of the .exe that can be found diving deep enough in the releases page you will find yourself with a very old version of region fixer that won't work. So don't do it.
 
 * **What does Minecraft Region-Fixer do?** It scans Minecraft worlds (Anvil format) searching for errors and reports them. It can also help to fix some of those errors.
 
