@@ -266,7 +266,7 @@ If you have backups of you minecraft world you can use them to replace all the b
 ```
 There are options to replace all the chunks problems and all the region problems.
 
-###Handling too many entities problems.
+### Handling too many entities problems.
 Sometimes, while playing Minecraft, you ask to yourself "What would happend if I fill a whole chunk with TNT and I light it?". Well It's pretty awesome but after that your world probably won't work anymore because thousands of entities are moving in every direction and the server is dying trying to move all of them.
 
 When this happens you can use the options `--entity-limit` and `--delete-entities` to remove **all** the entities in any chunk that has more entities than the number given to `--entity-limit` (150 entities by default).
