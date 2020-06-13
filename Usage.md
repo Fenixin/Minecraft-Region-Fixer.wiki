@@ -67,7 +67,7 @@ You can also:
     Region files problems:
     No problems found.
 ```
-### Scanning a Minecraf world or a set of Minecraft worlds.
+### Scanning a Minecraft world or a set of Minecraft worlds.
 The typical usage of Region-Fixer will be to scan a whole world. To do that only point it to the world path. For exampe:
 ```
     $ regionfixer.py -p 4  c:\worlds\broken-world
