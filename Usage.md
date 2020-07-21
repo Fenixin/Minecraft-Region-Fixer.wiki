@@ -349,6 +349,25 @@ Also, **this method will delete all the entities** in those chunks, at the momen
 - vehicles (boats and minecarts)
 - dynamic tiles (falling sand, primed TNT)
 
+### Verbose
+If you scan a world using the `--verbose` option, RegionFixer will print a line for each file scanned. The line will look, for data files, something like this:
+```
+Scanned raids.dat    (File: "raids.dat"; status: OK)............ 1/1
+```
+An I think it's pretty self explanatory. For region files:
+```
+Scanned r.-3.-5.mca  (c:0, w:0, tme:0, so:0, mt:0, t:930)....... 76/149
+```
+Those codes mean:
+* **c:** number of corrupted chunks
+* **w:** number of wrong located chunks
+* **tme:** number of chunks with too many entities
+* **so:** number of chunks sharing offset with other chunks
+* **mt:** number of chunks with the `Entities` TAG missing
+* **t:** total of chunks in that region file
+
+To know more about these problems see [[Chunk and region problems]].
+
 ### Interactive mode.
 This mode allows you to keep the scan information while you decide what to do with your world. It's very useful if you don't know what's wrong in your world and a full scan takes a lot of time. To use this mode add the option `--interactive` or `-i`. Once in interactive mode you can use help to see a list of commands.
 
