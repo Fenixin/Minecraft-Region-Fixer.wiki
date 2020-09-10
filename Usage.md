@@ -369,9 +369,11 @@ Those codes mean:
 To know more about these problems see [[Chunk and region problems]].
 
 ### Interactive mode.
-This mode allows you to keep the scan information while you decide what to do with your world. It's very useful if you don't know what's wrong in your world and a full scan takes a lot of time. To use this mode add the option `--interactive` or `-i`. Once in interactive mode you can use help to see a list of commands.
+**This feature is deprecated**
 
-In this example we use interactive mode to remove chunks sharing offset. First we scan the world:
+~~This mode allows you to keep the scan information while you decide what to do with your world. It's very useful if you don't know what's wrong in your world and a full scan takes a lot of time. To use this mode add the option `--interactive` or `-i`. Once in interactive mode you can use help to see a list of commands.~~
+
+~~In this example we use interactive mode to remove chunks sharing offset. First we scan the world:~~
 
 ```
     $ python regionfixer.py -p 4 --interactive ~/cosas\ minecraft/Mundos\ corruptos\ \(anv
