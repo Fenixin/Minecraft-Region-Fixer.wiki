@@ -16,7 +16,7 @@ Once in the prompt navigate to the folder where you have decompressed region fix
 
 If you are unable to run Region Fixer refer to [[Troubleshooting]].
 
-Once you got it running you can read the program help using `python region-fixer.py --help`. That will print a ton of options and stuff. Some commonly used options are:
+Once you got it running you can read the program help using `python regionfixer.py --help`. That will print a ton of options and stuff. Some commonly used options are:
 
 * `--processes` or `-p` that will set the number of processes to use, this will speed up the scan a lot (if you have a few cores to spare).
 * `--log myfilename.txt` or `-l myfilename.txt` that will save a log file with in detail results.
